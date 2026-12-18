@@ -18,12 +18,9 @@ class MyQueue {
     }
 
     public int pop() {
-        if(stack1.isEmpty()){
-            return -1;
-        }else{
+        
             return stack1.pop();
-        }
-        //return stack2.pop();
+        
     }
 
     public int peek() {
